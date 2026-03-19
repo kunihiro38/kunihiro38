@@ -10,6 +10,12 @@ I'm a Project Manager in an IT company, and I enjoy coding as a hobby. 👨‍�
 
 * Main: **Project Management, AWS, Python**
 
+#### 🤖 AI Tools
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
+
+
 ## 📈 Status
 <p align="left"> 
   <img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunihiro38&layout=compact&show_icons=true" />
